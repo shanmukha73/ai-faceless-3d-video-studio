@@ -1,6 +1,6 @@
 # Faceless & 3D Video Studio — Copy-Paste Prompt Playbook
 
-> **Studio Edition by [Shanmukha RS (`@shanmukha73`)](https://github.com/shanmukha73)** • [YouTube `@DarthVaderXP`](https://www.youtube.com/@DarthVaderXP) • [www.everyly.in](https://www.everyly.in)
+> **Studio Edition by [Shanmukha RS (`@shanmukha73`)](https://github.com/shanmukha73)** • [YouTube `@DarthVaderXP`](https://www.youtube.com/@DarthVaderXP)
 
 ## 1. One-Time Setup
 ```text

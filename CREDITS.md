@@ -1,7 +1,7 @@
 # Credits & Attribution
 
 ## Faceless & 3D Video Studio — Packaged & Curated by
-**Shanmukha RS** ([@shanmukha73](https://github.com/shanmukha73) • [YouTube @DarthVaderXP](https://www.youtube.com/@DarthVaderXP) • [www.everyly.in](https://www.everyly.in))
+**Shanmukha RS** ([@shanmukha73](https://github.com/shanmukha73) • [YouTube @DarthVaderXP](https://www.youtube.com/@DarthVaderXP))
 - Flagship 3D product-style explainer system (`3d-studio-explainer-pattern` + `Studio3DExplainerTemplate.tsx` + `Studio3DThumbTemplate.tsx`)
 - Viral animated explainer pattern (`viral-explainer-pattern` + `ViralExplainerTemplate.tsx`)
 - 2D illustrated storytelling & cel-shaded anime documentary reference templates

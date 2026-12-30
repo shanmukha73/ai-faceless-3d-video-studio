@@ -1,6 +1,6 @@
 # 🎬 AI Faceless & 3D Video Studio (Antigravity + Remotion)
 
-> **Studio Edition curated, engineered & packaged by [Shanmukha RS (`@shanmukha73`)](https://github.com/shanmukha73)** • [YouTube `@DarthVaderXP`](https://www.youtube.com/@DarthVaderXP) • [www.everyly.in](https://www.everyly.in)
+> **Studio Edition curated, engineered & packaged by [Shanmukha RS (`@shanmukha73`)](https://github.com/shanmukha73)** • [YouTube `@DarthVaderXP`](https://www.youtube.com/@DarthVaderXP)
 >
 > *Looking for **gaming editing** (CS2, GTA 6, Kills, Clear-Zone overlays & Shorts)? Check out my sister repo: **[`shanmukha73/ai-gaming-video-editor`](https://github.com/shanmukha73/ai-gaming-video-editor)**!*
 
@@ -84,7 +84,6 @@
 **Curated & packaged by Shanmukha RS**
 - **GitHub:** [@shanmukha73](https://github.com/shanmukha73)
 - **YouTube:** [@DarthVaderXP](https://www.youtube.com/@DarthVaderXP)
-- **Website:** [www.everyly.in](https://www.everyly.in)
 - **Sister Repo (Gaming):** [ai-gaming-video-editor](https://github.com/shanmukha73/ai-gaming-video-editor)
 
 *Licensed under the MIT License — see [LICENSE](./LICENSE) and [CREDITS.md](./CREDITS.md).*

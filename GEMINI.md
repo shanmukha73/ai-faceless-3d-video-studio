@@ -14,5 +14,5 @@ An agentic video creation studio powered by Google Antigravity + Remotion + Thre
 3. Paste any prompt from [`PROMPT_PLAYBOOK.md`](./PROMPT_PLAYBOOK.md).
 
 ---
-**Curated by [Shanmukha RS (`@shanmukha73`)](https://github.com/shanmukha73)** • [YouTube `@DarthVaderXP`](https://www.youtube.com/@DarthVaderXP) • [www.everyly.in](https://www.everyly.in)
+**Curated by [Shanmukha RS (`@shanmukha73`)](https://github.com/shanmukha73)** • [YouTube `@DarthVaderXP`](https://www.youtube.com/@DarthVaderXP)
 *Looking for gaming editing (CS2, GTA 6)? See [`shanmukha73/ai-gaming-video-editor`](https://github.com/shanmukha73/ai-gaming-video-editor).*
