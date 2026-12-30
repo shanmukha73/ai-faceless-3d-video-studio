@@ -1,0 +1,48 @@
+# --- Secrets & machine-local configs ---
+.env
+.env.*
+!.env.example
+hardware.json
+editor_config.json
+
+# --- Video projects ---
+projects/*
+!projects/.gitkeep
+!projects/_assets
+projects/_assets/*
+!projects/_assets/music
+!projects/_assets/music/**
+!projects/_assets/sfx
+!projects/_assets/sfx/**
+
+# --- Showcase gallery ---
+!docs/showcase/
+!docs/showcase/**
+
+# --- Dependencies / environments ---
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# --- Build output ---
+remotion/out/
+remotion/dist/
+
+# --- Media defaults ---
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.flac
+*.ogg
+*.heic
+*.psd
+!pipeline/tests/voice/*.flac
+!pipeline/tools/cursors/*.png
+
+.DS_Store
+*.log
